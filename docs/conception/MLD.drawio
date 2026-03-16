@@ -1,80 +1,92 @@
 <mxfile host="65bd71144e">
     <diagram id="l_Mt4NF56CgnxRpJYqGe" name="Page-1">
-        <mxGraphModel dx="1913" dy="797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1913" dy="651" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="19" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#FFFFFF;" vertex="1" parent="1">
-                    <mxGeometry x="-130" y="240" width="840" height="330" as="geometry"/>
+                <mxCell id="19" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="-140" y="240" width="1000" height="290" as="geometry"/>
                 </mxCell>
-                <mxCell id="2" value="type" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="250" y="450" width="110" height="30" as="geometry"/>
+                <mxCell id="2" value="type" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="250" y="410" width="110" height="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="3" value="pokemon" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="3" value="pokemon" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="250" y="280" width="110" height="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="4" value="pokemon_characteristic" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+                <mxCell id="4" value="pokemon_characteristics" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
                     <mxGeometry x="60" y="280" width="150" height="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="5" value="team" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="400" y="280" width="110" height="30" as="geometry"/>
-                </mxCell>
-                <mxCell id="6" value="member" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="5" value="team" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="550" y="280" width="110" height="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="7" value="characteristic" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="6" value="member" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="280" width="110" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="characteristic" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="-90" y="280" width="110" height="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="8" value="&lt;div&gt;id&lt;/div&gt;name&lt;div&gt;value&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="8" value="&lt;div&gt;id&lt;/div&gt;name&lt;div&gt;value&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="-90" y="310" width="110" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="9" value="&lt;div&gt;id&lt;/div&gt;name&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;team_id&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;type_id&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="250" y="310" width="110" height="70" as="geometry"/>
+                <mxCell id="9" value="&lt;div&gt;id&lt;/div&gt;name&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;type_id&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="250" y="310" width="110" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="10" value="&lt;div&gt;id&lt;/div&gt;name" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="250" y="480" width="110" height="50" as="geometry"/>
+                <mxCell id="10" value="&lt;div&gt;id&lt;/div&gt;name" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="250" y="440" width="110" height="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="11" value="&lt;div&gt;id&lt;/div&gt;name" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="400" y="310" width="110" height="70" as="geometry"/>
+                <mxCell id="11" value="&lt;div&gt;id&lt;/div&gt;name" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="550" y="310" width="110" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="12" value="&lt;div&gt;id&lt;/div&gt;username&lt;div&gt;password&lt;/div&gt;&lt;div&gt;team_id&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="550" y="310" width="110" height="70" as="geometry"/>
+                <mxCell id="12" value="&lt;div&gt;id&lt;/div&gt;username&lt;div&gt;password&lt;/div&gt;&lt;div&gt;team_id&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="310" width="110" height="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="13" value="pokemon_id&lt;br&gt;characteristic_id" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+                <mxCell id="13" value="pokemon_id&lt;br&gt;characteristic_id" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
                     <mxGeometry x="60" y="310" width="150" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="14" value="" style="endArrow=classic;html=1;exitX=1.018;exitY=0.886;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="9" target="10">
+                <mxCell id="14" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="9" target="10" edge="1">
                     <mxGeometry width="50" height="50" relative="1" as="geometry">
                         <mxPoint x="450" y="450" as="sourcePoint"/>
                         <mxPoint x="380" y="540" as="targetPoint"/>
                         <Array as="points">
-                            <mxPoint x="380" y="372"/>
-                            <mxPoint x="380" y="493"/>
+                            <mxPoint x="380" y="355"/>
+                            <mxPoint x="380" y="453"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="15" value="" style="endArrow=classic;html=1;exitX=0.982;exitY=0.614;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="9">
+                <mxCell id="16" value="" style="endArrow=classic;html=1;exitX=-0.009;exitY=0.857;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="12" target="11" edge="1">
                     <mxGeometry width="50" height="50" relative="1" as="geometry">
-                        <mxPoint x="400" y="380" as="sourcePoint"/>
-                        <mxPoint x="400" y="340" as="targetPoint"/>
+                        <mxPoint x="380" y="380" as="sourcePoint"/>
+                        <mxPoint x="430" y="330" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="16" value="" style="endArrow=classic;html=1;exitX=-0.009;exitY=0.857;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="12" target="11">
+                <mxCell id="17" value="" style="endArrow=classic;html=1;exitX=1.007;exitY=0.383;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="13" target="9" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="400" y="380" as="sourcePoint"/>
+                        <mxPoint x="240" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="18" value="" style="endArrow=classic;html=1;exitX=-0.02;exitY=0.65;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="13" target="8" edge="1">
                     <mxGeometry width="50" height="50" relative="1" as="geometry">
                         <mxPoint x="400" y="380" as="sourcePoint"/>
                         <mxPoint x="450" y="330" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="17" value="" style="endArrow=classic;html=1;exitX=1.007;exitY=0.383;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.009;entryY=0.143;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="13" target="9">
+                <mxCell id="20" value="team_pokemons" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="280" width="110" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="pokemon_id&lt;br&gt;team_id" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="310" width="110" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="endArrow=classic;html=1;exitX=0.02;exitY=0.4;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" parent="1" source="21" target="9" edge="1">
                     <mxGeometry width="50" height="50" relative="1" as="geometry">
-                        <mxPoint x="400" y="380" as="sourcePoint"/>
-                        <mxPoint x="200" y="400" as="targetPoint"/>
+                        <mxPoint x="440" y="340" as="sourcePoint"/>
+                        <mxPoint x="490" y="290" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="18" value="" style="endArrow=classic;html=1;exitX=-0.02;exitY=0.65;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="8">
+                <mxCell id="24" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.386;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="21" target="11" edge="1">
                     <mxGeometry width="50" height="50" relative="1" as="geometry">
-                        <mxPoint x="400" y="380" as="sourcePoint"/>
-                        <mxPoint x="450" y="330" as="targetPoint"/>
+                        <mxPoint x="430" y="340" as="sourcePoint"/>
+                        <mxPoint x="480" y="290" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>
