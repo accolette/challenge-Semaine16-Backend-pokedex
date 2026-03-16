@@ -12,7 +12,7 @@
 
 | ☑  | En tant que | je souhaite pouvoir                   | afin de                              |
 | --- | ----------- | ------------------------------------- | ------------------------------------ |
-| [ ] | visiteur    | consulter la page des équipes         | voir la liste des équipes existantes |
+| [X] | visiteur    | consulter la page des équipes         | voir la liste des équipes existantes |
 | [ ] | visiteur    | consulter la page/modale d'une équipe | consulter ses caractéristiques       |
 | [ ] | visiteur    | créer une équipe                      | l'administrer                        |
 | [ ] | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
