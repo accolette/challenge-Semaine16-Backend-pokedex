@@ -1,0 +1,6 @@
+@baseUrl = http://localhost:{{$dotenv PORT}}
+
+### Get all teams
+GET {{baseUrl}}/teams
+Content-Type: application/json
+
