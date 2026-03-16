@@ -39,7 +39,7 @@
 
 | ☑  | En tant que                                                      | je souhaite pouvoir                  | afin de                                            |
 | --- | ---------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------- |
-|     | faire le MCD /MLD                                                |                                      |                                                    |
+| ☑  | faire le MCD / MLD                                               |                                      |                                                    |
 |     | Ajouter des routes pour augmenter le nombre de features de l'API |                                      |                                                    |
 |     | Ajouter les autorisations                                        |                                      |                                                    |
 |     | Ajouter Swagger                                                  |                                      |                                                    |
