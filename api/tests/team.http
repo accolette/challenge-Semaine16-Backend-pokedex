@@ -4,3 +4,7 @@
 GET {{baseUrl}}/teams
 Content-Type: application/json
 
+### Get one team
+GET {{baseUrl}}/teams/2
+Content-Type: application/json
+
