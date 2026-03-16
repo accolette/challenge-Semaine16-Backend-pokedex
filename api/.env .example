@@ -1,2 +1,3 @@
 PORT=
 PG_URL=postgres://user:password@localhost/databaseName
+NODE_ENV=development OR production

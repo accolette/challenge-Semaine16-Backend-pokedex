@@ -5,6 +5,14 @@ GET {{baseUrl}}/teams
 Content-Type: application/json
 
 ### Get one team
-GET {{baseUrl}}/teams/2
+GET {{baseUrl}}/teams/3
 Content-Type: application/json
 
+### Create a team
+POST {{baseUrl}}/teams
+Content-Type: application/json
+
+{
+  "name": "yello",
+  "description": "Hello"
+}
