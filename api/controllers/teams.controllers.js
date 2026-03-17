@@ -48,10 +48,20 @@ export const createTeam = async (req, res, next) => {
 
 export const updateTeam = async (req, res, next) => {
   try {
+    console.log(Object.keys(req.body));
     if (Object.keys(req.body).length === 0) {
       return res.status(400).json("No data found for the update");
     }
-    const team = await Team.update(req.body, { where: { id: req.params.id } });
+
+    await Team.update(req.body, { where: { id: req.params.id } });
+    if (req.body.newPokemon) {
+      const newPokemon = await Pokemon.findOne({
+        where: { name: req.body.newPokemon },
+      });
+      const team = await Team.findByPk(req.params.id);
+      await team.addPokemon(newPokemon);
+    }
+
     res
       .status(201)
       .json({ "Data updated": await Team.findByPk(req.params.id, teamsInfo) });

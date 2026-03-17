@@ -23,5 +23,6 @@ Content-Type: application/json
 
 {
   "name": "Salut !",
-  "description": "Hello"
+  "description": "Hello",
+  "newPokemon": "Tortank"
 }

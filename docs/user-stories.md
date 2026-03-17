@@ -10,28 +10,28 @@
 
 ## Version minimale
 
-| ☑  | En tant que | je souhaite pouvoir                   | afin de                              |
-| --- | ----------- | ------------------------------------- | ------------------------------------ |
-| ☑  | visiteur    | consulter la page des équipes         | voir la liste des équipes existantes |
-| ☑  | visiteur    | consulter la page/modale d'une équipe | consulter ses caractéristiques       |
-| ☑  | visiteur    | créer une équipe                      | l'administrer                        |
-| ☑  | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
-|     | visiteur    | ajouter un Pokémon à une équipe       | l'administrer                        |
-|     | visiteur    | retirer un Pokémon d'une équipe       | l'administrer                        |
-|     | visiteur    | supprimer une équipe                  | l'administrer                        |
+| ☑  | N°  | En tant que | je souhaite pouvoir                   | afin de                              |
+| --- | --- | ----------- | ------------------------------------- | ------------------------------------ |
+| ☑  | 1   | visiteur    | consulter la page des équipes         | voir la liste des équipes existantes |
+| ☑  | 2   | visiteur    | consulter la page/modale d'une équipe | consulter ses caractéristiques       |
+| ☑  | 3   | visiteur    | créer une équipe                      | l'administrer                        |
+| ☑  | 4   | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
+| ☑  | 5   | visiteur    | ajouter un Pokémon à une équipe       | l'administrer                        |
+|     | 6   | visiteur    | retirer un Pokémon d'une équipe       | l'administrer                        |
+|     | 7   | visiteur    | supprimer une équipe                  | l'administrer                        |
 
 
 
 ## Version attendue
 
-| ☑  | En tant que | je souhaite pouvoir                        | afin de                                         |
-| --- | ----------- | ------------------------------------------ | ----------------------------------------------- |
-|  | visiteur    | consulter la page des Pokémons             | voir la liste des Pokémons existants            |
-|  | visiteur    | consulter la page/modale d'un Pokémon      | consulter ses caractéristiques                  |
-|  | visiteur    | consulter la page récapitulative des types | lister les différents types existants           |
-|  | visiteur    | consulter la page récapitulative d'un type | consulter la page récapitulative d'un type      |
-|  | visiteur    | accéder à une page d'inscription           | me créer un compte                              |
-|  | visiteur    | accéder à une page de connexion            | me connecter et profiter des droits des membres |
+| ☑  | N°  | En tant que | je souhaite pouvoir                        | afin de                                         |
+| --- | --- | ----------- | ------------------------------------------ | ----------------------------------------------- |
+|     | 8   | visiteur    | consulter la page des Pokémons             | voir la liste des Pokémons existants            |
+|     | 9   | visiteur    | consulter la page/modale d'un Pokémon      | consulter ses caractéristiques                  |
+|     | 10  | visiteur    | consulter la page récapitulative des types | lister les différents types existants           |
+|     | 11  | visiteur    | consulter la page récapitulative d'un type | consulter la page récapitulative d'un type      |
+|     | 12  | visiteur    | accéder à une page d'inscription           | me créer un compte                              |
+|     | 13  | visiteur    | accéder à une page de connexion            | me connecter et profiter des droits des membres |
 
 
 

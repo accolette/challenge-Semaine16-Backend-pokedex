@@ -9,6 +9,7 @@ const creationSchema = Joi.object({
 const udpateSchema = Joi.object({
   name: Joi.string().max(128),
   description: Joi.string(),
+  newPokemon: Joi.string().max(128),
 });
 
 export function validateCreationUpdate(req, res, next) {
