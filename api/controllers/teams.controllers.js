@@ -79,3 +79,15 @@ export const updateTeam = async (req, res, next) => {
     next(err);
   }
 };
+
+export const deleteOneTeam = async (req, res, next) => {
+  try {
+    const team = await Team.destroy({ where: { id: req.params.id } });
+    if (!team) return next(notFound("No team found"));
+    res
+      .status(200)
+      .json(`Team with id ${req.params.id} has been successfully deleted`);
+  } catch (err) {
+    next(err);
+  }
+};

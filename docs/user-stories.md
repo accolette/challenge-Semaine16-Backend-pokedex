@@ -18,7 +18,7 @@
 | ☑  | 4   | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
 | ☑  | 5   | visiteur    | ajouter un Pokémon à une équipe       | l'administrer                        |
 | ☑  | 6   | visiteur    | retirer un Pokémon d'une équipe       | l'administrer                        |
-|     | 7   | visiteur    | supprimer une équipe                  | l'administrer                        |
+| ☑  | 7   | visiteur    | supprimer une équipe                  | l'administrer                        |
 
 
 
