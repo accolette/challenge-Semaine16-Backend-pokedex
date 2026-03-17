@@ -5,7 +5,7 @@ GET {{baseUrl}}/teams
 Content-Type: application/json
 
 ### Get one team
-GET {{baseUrl}}/teams/16
+GET {{baseUrl}}/teams/1
 Content-Type: application/json
 
 ### Create a team
@@ -24,5 +24,6 @@ Content-Type: application/json
 {
   "name": "Salut !",
   "description": "Hello",
-  "newPokemon": "Tortank"
+  "addPokemon": "Tortank",
+  "removePokemon": "Florizarre"
 }

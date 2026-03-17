@@ -54,12 +54,22 @@ export const updateTeam = async (req, res, next) => {
     }
 
     await Team.update(req.body, { where: { id: req.params.id } });
-    if (req.body.newPokemon) {
-      const newPokemon = await Pokemon.findOne({
-        where: { name: req.body.newPokemon },
+    const team = await Team.findByPk(req.params.id);
+
+    if (req.body.addPokemon) {
+      const addPokemon = await Pokemon.findOne({
+        where: { name: req.body.addPokemon },
       });
-      const team = await Team.findByPk(req.params.id);
-      await team.addPokemon(newPokemon);
+      if (!addPokemon) return next(notFound("Pokemon name not found"));
+      await team.addPokemon(addPokemon);
+    }
+
+    if (req.body.removePokemon) {
+      const removePokemon = await Pokemon.findOne({
+        where: { name: req.body.removePokemon },
+      });
+      if (!removePokemon) return next(notFound("Pokemon name not found"));
+      await team.removePokemon(removePokemon);
     }
 
     res
