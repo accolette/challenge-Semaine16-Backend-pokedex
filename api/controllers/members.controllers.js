@@ -1,3 +1,5 @@
+import argon2 from "argon2";
+
 import { Member, Team } from "../models/index.models.js";
 import { notFound } from "../utils/errors.js";
 
@@ -22,6 +24,25 @@ export const getOneMember = async (req, res, next) => {
     if (!member) return next(notFound("Member not found"));
     res.status(200).json(member);
   } catch (err) {
+    next(err);
+  }
+};
+
+export const register = async (req, res, next) => {
+  req.body.password = await argon2.hash(req.body.password);
+
+  try {
+    if (req.body.team) {
+      const teamId = await Team.findOne({ where: { name: req.body.team } });
+      req.body.team_id = teamId.id;
+    }
+
+    const member = await Member.create(req.body);
+    res.status(201).json(`New member created : ${member.username}`);
+  } catch (err) {
+    if (err.name == "SequelizeUniqueConstraintError") {
+      return res.status(409).json({ error: "Username already exists" });
+    }
     next(err);
   }
 };

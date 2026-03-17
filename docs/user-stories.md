@@ -30,7 +30,7 @@
 | ☑  | 9   | visiteur    | consulter la page/modale d'un Pokémon      | consulter ses caractéristiques                  |
 | ☑  | 10  | visiteur    | consulter la page récapitulative des types | lister les différents types existants           |
 | ☑  | 11  | visiteur    | consulter la page récapitulative d'un type | consulter la page récapitulative d'un type      |
-|     | 12  | visiteur    | accéder à une page d'inscription           | me créer un compte                              |
+| ☑  | 12  | visiteur    | accéder à une page d'inscription           | me créer un compte                              |
 |     | 13  | visiteur    | accéder à une page de connexion            | me connecter et profiter des droits des membres |
 
 
