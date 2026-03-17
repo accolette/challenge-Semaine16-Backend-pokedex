@@ -4,6 +4,7 @@ import "dotenv/config";
 import teamsRouter from "./routes/teams.routes.js";
 import pokemonsRouter from "./routes/pokemons.routes.js";
 import typesRouter from "./routes/types.routes.js";
+import membersRouter from "./routes/members.routes.js";
 import {
   errorHandler,
   notFoundHandler,
@@ -18,6 +19,7 @@ app.use(express.json());
 app.use("/teams", teamsRouter);
 app.use("/pokemons", pokemonsRouter);
 app.use("/types", typesRouter);
+app.use("/members", membersRouter);
 
 app.use(notFoundHandler); // 404
 app.use(errorHandler); // 500

@@ -1,0 +1,9 @@
+@baseUrl = http://localhost:{{$dotenv PORT}}
+
+### Get all members
+GET {{baseUrl}}/members
+Content-Type: application/json
+
+### Get one member
+GET {{baseUrl}}/members/5
+Content-Type: application/json
