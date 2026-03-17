@@ -1,0 +1,9 @@
+@baseUrl = http://localhost:{{$dotenv PORT}}
+
+### Get all pokemons
+GET {{baseUrl}}/pokemons
+Content-Type: application/json
+
+### Get one pokemon
+GET {{baseUrl}}/pokemons/2
+Content-Type: application/json

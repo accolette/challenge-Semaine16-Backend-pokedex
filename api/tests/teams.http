@@ -27,3 +27,7 @@ Content-Type: application/json
   "addPokemon": "Tortank",
   "removePokemon": "Florizarre"
 }
+
+### Delete one team
+DELETE {{baseUrl}}/teams/2
+Content-Type: application/json

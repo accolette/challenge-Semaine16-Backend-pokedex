@@ -26,8 +26,8 @@
 
 | ☑  | N°  | En tant que | je souhaite pouvoir                        | afin de                                         |
 | --- | --- | ----------- | ------------------------------------------ | ----------------------------------------------- |
-|     | 8   | visiteur    | consulter la page des Pokémons             | voir la liste des Pokémons existants            |
-|     | 9   | visiteur    | consulter la page/modale d'un Pokémon      | consulter ses caractéristiques                  |
+| ☑  | 8   | visiteur    | consulter la page des Pokémons             | voir la liste des Pokémons existants            |
+| ☑  | 9   | visiteur    | consulter la page/modale d'un Pokémon      | consulter ses caractéristiques                  |
 |     | 10  | visiteur    | consulter la page récapitulative des types | lister les différents types existants           |
 |     | 11  | visiteur    | consulter la page récapitulative d'un type | consulter la page récapitulative d'un type      |
 |     | 12  | visiteur    | accéder à une page d'inscription           | me créer un compte                              |

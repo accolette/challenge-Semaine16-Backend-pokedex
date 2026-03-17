@@ -2,6 +2,7 @@ import express from "express";
 import "dotenv/config";
 
 import teamsRouter from "./routes/teams.routes.js";
+import pokemonsRouter from "./routes/pokemons.routes.js";
 import {
   errorHandler,
   notFoundHandler,
@@ -14,6 +15,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 
 app.use("/teams", teamsRouter);
+app.use("/pokemons", pokemonsRouter);
 
 app.use(notFoundHandler); // 404
 app.use(errorHandler); // 500
