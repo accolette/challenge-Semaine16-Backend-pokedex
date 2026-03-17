@@ -1,0 +1,9 @@
+@baseUrl = http://localhost:{{$dotenv PORT}}
+
+### Get all types
+GET {{baseUrl}}/types
+Content-Type: application/json
+
+### Get one type
+GET {{baseUrl}}/types/5
+Content-Type: application/json
