@@ -1,11 +1,12 @@
 @baseUrl = http://localhost:{{$dotenv PORT}}
 
+
 ### Get all members
 GET {{baseUrl}}/members
 Content-Type: application/json
 
 ### Get one member
-GET {{baseUrl}}/members/3
+GET {{baseUrl}}/members/13
 Content-Type: application/json
 
 ### Register
@@ -25,4 +26,19 @@ Content-Type: application/json
 {
   "username": "Yellow",
   "password": "Hello1234/"
+}
+
+### Have info about my account
+GET {{baseUrl}}/members/me
+Content-Type: application/json
+Authorization: Bearer {{$dotenv TOKEN}}
+
+
+### Update info about my account
+PATCH {{baseUrl}}/members/me
+Content-Type: application/json
+Authorization: Bearer {{$dotenv TOKEN}}
+
+{
+  "username": "Toto"
 }

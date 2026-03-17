@@ -1,6 +1,7 @@
 import { Router } from "express";
 
 import { validateCreationUpdate } from "../middlewares/teams.middlewares.js";
+import { authenticate } from "../middlewares/commons.middlewares.js";
 import {
   getAllTeams,
   getOneTeam,
@@ -14,7 +15,7 @@ const router = Router();
 router.get("/", getAllTeams);
 router.get("/:id", getOneTeam);
 router.post("/", validateCreationUpdate, createTeam);
-router.patch("/:id", validateCreationUpdate, updateTeam);
-router.delete("/:id", deleteOneTeam);
+router.patch("/:id", authenticate, validateCreationUpdate, updateTeam);
+router.delete("/:id", authenticate, deleteOneTeam);
 
 export default router;

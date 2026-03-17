@@ -53,7 +53,7 @@ const udpateSchema = Joi.object({
         "Password must contain at least one special character",
       "password.noWhiteSpaces": "Password must not contain spaces",
     }),
-  team: Joi.string().max(128),
+  addTeam: Joi.string().max(128),
 });
 
 export function validateCreationUpdate(req, res, next) {

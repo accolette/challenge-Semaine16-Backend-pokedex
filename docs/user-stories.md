@@ -37,14 +37,17 @@
 
 ## Bonus
 
-| ☑  | En tant que                                                      | je souhaite pouvoir                  | afin de                                            |
-| --- | ---------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------- |
-| ☑  | faire le MCD / MLD                                               |                                      |                                                    |
-|     | Ajouter des routes pour augmenter le nombre de features de l'API |                                      |                                                    |
-|     | Ajouter les autorisations                                        |                                      |                                                    |
-|     | Ajouter Swagger                                                  |                                      |                                                    |
-|     | visiteur                                                         | comparer deux Pokémons               | m'aider à faire mon choix                          |
-|     | visiteur                                                         | rechercher un Pokémon par son nom    | le retrouver facilement via une barre de recherche |
-|     | visiteur                                                         | voter pour un Pokémon                | montrer mon intérêt pour ce Pokémon                |
-|     | visiteur                                                         | voir le nombre de votes d'un Pokémon | voir l'intérêt général de ce Pokémon               |
-|     | visiteur                                                         | consulter le podium des Pokémons     | voir les 10 Pokémons les plus populaires           |
+| ☑  | En tant que                                                               | je souhaite pouvoir                  | afin de                                            |
+| --- | ------------------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------- |
+| ☑  | faire le MCD / MLD                                                        |                                      |                                                    |
+|     | Ajouter des routes pour augmenter le nombre de features de l'API          |                                      |                                                    |
+| ☑  | Ajouter le principe d'authentification                                    |                                      |                                                    |
+| ☑  | Membre                                                                    | me connecter et modifier mes infos   | mettre à jour mes infos                            |
+|     | Membre d'une équipe                                                       | modifier les pokemons de l'équipe    | gérer les pokemons de léquipe                      |
+|     | Ajouter des roles pour aller plus loin sur les autorisations avec le CRUD |                                      |                                                    |
+|     | Ajouter Swagger                                                           |                                      |                                                    |
+|     | visiteur                                                                  | comparer deux Pokémons               | m'aider à faire mon choix                          |
+|     | visiteur                                                                  | rechercher un Pokémon par son nom    | le retrouver facilement via une barre de recherche |
+|     | visiteur                                                                  | voter pour un Pokémon                | montrer mon intérêt pour ce Pokémon                |
+|     | visiteur                                                                  | voir le nombre de votes d'un Pokémon | voir l'intérêt général de ce Pokémon               |
+|     | visiteur                                                                  | consulter le podium des Pokémons     | voir les 10 Pokémons les plus populaires           |
