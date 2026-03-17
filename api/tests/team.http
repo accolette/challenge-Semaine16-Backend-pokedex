@@ -5,7 +5,7 @@ GET {{baseUrl}}/teams
 Content-Type: application/json
 
 ### Get one team
-GET {{baseUrl}}/teams/3
+GET {{baseUrl}}/teams/16
 Content-Type: application/json
 
 ### Create a team
@@ -13,6 +13,15 @@ POST {{baseUrl}}/teams
 Content-Type: application/json
 
 {
-  "name": "yello",
+  "name": "Yellow",
+  "description": "Hello"
+}
+
+### Update a team
+PATCH {{baseUrl}}/teams/16
+Content-Type: application/json
+
+{
+  "name": "Salut !",
   "description": "Hello"
 }

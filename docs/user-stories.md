@@ -15,7 +15,7 @@
 | ☑  | visiteur    | consulter la page des équipes         | voir la liste des équipes existantes |
 | ☑  | visiteur    | consulter la page/modale d'une équipe | consulter ses caractéristiques       |
 | ☑  | visiteur    | créer une équipe                      | l'administrer                        |
-|     | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
+| ☑  | visiteur    | modifier le nom d'une équipe          | l'administrer                        |
 |     | visiteur    | ajouter un Pokémon à une équipe       | l'administrer                        |
 |     | visiteur    | retirer un Pokémon d'une équipe       | l'administrer                        |
 |     | visiteur    | supprimer une équipe                  | l'administrer                        |

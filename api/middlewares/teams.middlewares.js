@@ -6,6 +6,15 @@ const creationSchema = Joi.object({
   description: Joi.string(),
 });
 
-export function validateCreation(req, res, next) {
-  checkBody(creationSchema, req.body, res, next);
+const udpateSchema = Joi.object({
+  name: Joi.string().max(128),
+  description: Joi.string(),
+});
+
+export function validateCreationUpdate(req, res, next) {
+  if (req.method === "POST") {
+    checkBody(creationSchema, req.body, res, next);
+  } else if (req.method === "PATCH") {
+    checkBody(udpateSchema, req.body, res, next);
+  }
 }
