@@ -46,3 +46,17 @@ export const register = async (req, res, next) => {
     next(err);
   }
 };
+
+export const login = async (req, res, next) => {
+  try {
+    const member = await Member.findOne({
+      where: { username: req.body.username },
+    });
+    if (!member || !(await argon2.verify(member.password, req.body.password))) {
+      return res.status(401).json({ error: "Invalid email or password" });
+    }
+    res.status(200).json(`Welcome : ${member.username}`);
+  } catch (err) {
+    next(err);
+  }
+};

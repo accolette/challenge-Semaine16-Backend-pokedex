@@ -5,7 +5,7 @@ GET {{baseUrl}}/members
 Content-Type: application/json
 
 ### Get one member
-GET {{baseUrl}}/members/14
+GET {{baseUrl}}/members/3
 Content-Type: application/json
 
 ### Register
@@ -16,4 +16,13 @@ Content-Type: application/json
   "username": "Yellow",
   "password": "Hello1234/",
   "team": "La Team de lenfer"
+}
+
+### Login
+POST {{baseUrl}}/members/login
+Content-Type: application/json
+
+{
+  "username": "Yellow",
+  "password": "Hello1234/"
 }
