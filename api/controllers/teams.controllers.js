@@ -48,7 +48,6 @@ export const createTeam = async (req, res, next) => {
 
 export const updateTeam = async (req, res, next) => {
   try {
-    console.log(Object.keys(req.body));
     if (Object.keys(req.body).length === 0) {
       return res.status(400).json("No data found for the update");
     }

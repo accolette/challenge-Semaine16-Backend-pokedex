@@ -41,6 +41,7 @@
 | --- | ------------------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------- |
 | ☑  | faire le MCD / MLD                                                        |                                      |                                                    |
 |     | Ajouter des routes pour augmenter le nombre de features de l'API          |                                      |                                                    |
+|  ☑  | Ajouter un fichier de suivi des Logs                                      |                                      |                                                    |
 | ☑  | Ajouter le principe d'authentification                                    |                                      |                                                    |
 | ☑  | Membre                                                                    | me connecter et modifier mes infos   | mettre à jour mes infos                            |
 |     | Membre d'une équipe                                                       | modifier les pokemons de l'équipe    | gérer les pokemons de léquipe                      |

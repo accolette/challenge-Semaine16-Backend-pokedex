@@ -6,7 +6,7 @@ GET {{baseUrl}}/members
 Content-Type: application/json
 
 ### Get one member
-GET {{baseUrl}}/members/13
+GET {{baseUrl}}/members/1
 Content-Type: application/json
 
 ### Register

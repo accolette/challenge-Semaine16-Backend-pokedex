@@ -23,7 +23,9 @@ export const getAllMembers = async (req, res, next) => {
 export const getOneMember = async (req, res, next) => {
   try {
     const member = await Member.findByPk(req.params.id, membersInfo);
-    if (!member) return next(notFound("Member not found"));
+    if (!member) {
+      return next(notFound("Member not found"));
+    }
     return res.status(200).json(member);
   } catch (err) {
     next(err);
