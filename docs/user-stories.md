@@ -46,7 +46,7 @@
 | ☑  | Membre                                                                    | me connecter et modifier mes infos   | mettre à jour mes infos                            |
 |     | Membre d'une équipe                                                       | modifier les pokemons de l'équipe    | gérer les pokemons de léquipe                      |
 |     | Ajouter des roles pour aller plus loin sur les autorisations avec le CRUD |                                      |                                                    |
-|     | Ajouter Swagger                                                           |                                      |                                                    |
+| ☑  | Ajouter Swagger                                                           |                                      |                                                    |
 |     | visiteur                                                                  | comparer deux Pokémons               | m'aider à faire mon choix                          |
 |     | visiteur                                                                  | rechercher un Pokémon par son nom    | le retrouver facilement via une barre de recherche |
 |     | visiteur                                                                  | voter pour un Pokémon                | montrer mon intérêt pour ce Pokémon                |
