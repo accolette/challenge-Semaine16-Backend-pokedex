@@ -1,12 +1,12 @@
 import "dotenv/config";
 import jwt from "jsonwebtoken";
+import rateLimit from "express-rate-limit";
 
 import { Member } from "../models/index.models.js";
 import { writeToLog } from "../utils/loggin.js";
 
-/**
- * 404 handler
- */
+// ================== 404 Handler ==================
+
 export const notFoundHandler = (req, res) => {
   writeToLog(`ERROR 404 : Route ${req.originalUrl} not found`);
   return res.status(404).json({
@@ -16,9 +16,8 @@ export const notFoundHandler = (req, res) => {
   });
 };
 
-/**
- * Global error handler — via next(err)
- */
+// ================== 500 Handler ==================
+
 export const errorHandler = (err, req, res, next) => {
   const statusCode = err.status || err.statusCode || 500;
 
@@ -36,10 +35,12 @@ export const errorHandler = (err, req, res, next) => {
   });
 };
 
-/**
- * Authenticate check
- */
+// ================== Authenticate Check ==================
+
 export const authenticate = async (req, res, next) => {
+  if (!process.env.JWT_SECRET) {
+    return res.status(500).json({ error: "JWT_SECRET missing or invalid" });
+  }
   const authHeader = req.headers.authorization;
   if (!authHeader || !authHeader.startsWith("Bearer ")) {
     return res
@@ -58,7 +59,14 @@ export const authenticate = async (req, res, next) => {
     }
     next();
   } catch (error) {
-    console.log(error);
+    writeToLog(`ERROR 401 : ${error.message}`);
     return res.status(401).json({ error: "Invalid or expired token" });
   }
 };
+
+// Rate limiter : to prevent too many login/register attempts
+export const authLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 min
+  max: 5, // 5 tentatives max
+  message: "Too many attempts, try again later",
+});

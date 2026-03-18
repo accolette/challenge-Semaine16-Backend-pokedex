@@ -5,7 +5,7 @@ GET {{baseUrl}}/teams
 Content-Type: application/json
 
 ### Get one team
-GET {{baseUrl}}/teams/1
+GET {{baseUrl}}/teams/16
 Content-Type: application/json
 
 ### Create a team
@@ -18,8 +18,9 @@ Content-Type: application/json
 }
 
 ### Update a team
-PATCH {{baseUrl}}/teams/16
+PATCH {{baseUrl}}/teams/1
 Content-Type: application/json
+Authorization: Bearer {{$dotenv TOKEN}}
 
 {
   "name": "Salut !",
@@ -31,3 +32,4 @@ Content-Type: application/json
 ### Delete one team
 DELETE {{baseUrl}}/teams/2
 Content-Type: application/json
+Authorization: Bearer {{$dotenv TOKEN}}

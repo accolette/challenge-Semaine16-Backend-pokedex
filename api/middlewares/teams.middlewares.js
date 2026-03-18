@@ -6,7 +6,7 @@ const creationSchema = Joi.object({
   description: Joi.string(),
 });
 
-const udpateSchema = Joi.object({
+const updateSchema = Joi.object({
   name: Joi.string().max(128),
   description: Joi.string(),
   addPokemon: Joi.string().max(128),
@@ -17,6 +17,6 @@ export function validateCreationUpdate(req, res, next) {
   if (req.method === "POST") {
     checkBody(creationSchema, req.body, res, next);
   } else if (req.method === "PATCH") {
-    checkBody(udpateSchema, req.body, res, next);
+    checkBody(updateSchema, req.body, res, next);
   }
 }

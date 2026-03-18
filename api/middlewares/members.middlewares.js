@@ -31,7 +31,7 @@ const creationSchema = Joi.object({
   team: Joi.string().max(128),
 });
 
-const udpateSchema = Joi.object({
+const updateSchema = Joi.object({
   username: Joi.string().max(128).messages({
     "string.empty": "Username is required",
     "string.max": "Username must be under 128 characters",
@@ -60,6 +60,6 @@ export function validateCreationUpdate(req, res, next) {
   if (req.method === "POST") {
     checkBody(creationSchema, req.body, res, next);
   } else if (req.method === "PATCH") {
-    checkBody(udpateSchema, req.body, res, next);
+    checkBody(updateSchema, req.body, res, next);
   }
 }

@@ -38,6 +38,9 @@ export const register = async (req, res, next) => {
   try {
     if (req.body.team) {
       const teamId = await Team.findOne({ where: { name: req.body.team } });
+      if (!teamId) {
+        return next(notFound("Team not found"));
+      }
       req.body.team_id = teamId.id;
     }
 
@@ -64,9 +67,10 @@ export const login = async (req, res, next) => {
       expiresIn: "2h",
     });
 
-    return res
-      .status(200)
-      .json(`Welcome : ${member.username}, your token is : ${token}`);
+    return res.status(200).json({
+      token: token,
+      member: { id: member.id, username: member.username },
+    });
   } catch (err) {
     next(err);
   }
@@ -75,7 +79,9 @@ export const login = async (req, res, next) => {
 export const aboutMe = async (req, res, next) => {
   try {
     const member = await Member.findByPk(req.member.member_id, membersInfo);
-    if (!member) return next(notFound("Member not found"));
+    if (!member) {
+      return next(notFound("Member not found"));
+    }
     return res.status(200).json(member);
   } catch (err) {
     next(err);
@@ -104,7 +110,7 @@ export const modifyMe = async (req, res, next) => {
       where: { id: req.member.member_id },
     });
 
-    res.status(201).json({
+    res.status(200).json({
       "Data updated": await Member.findByPk(req.member.member_id, membersInfo),
     });
   } catch (err) {

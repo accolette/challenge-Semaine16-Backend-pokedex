@@ -14,7 +14,7 @@ const router = Router();
 
 router.get("/", getAllTeams);
 router.get("/:id", getOneTeam);
-router.post("/", validateCreationUpdate, createTeam);
+router.post("/", authenticate, validateCreationUpdate, createTeam);
 router.patch("/:id", authenticate, validateCreationUpdate, updateTeam);
 router.delete("/:id", authenticate, deleteOneTeam);
 

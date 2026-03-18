@@ -72,7 +72,7 @@ export const updateTeam = async (req, res, next) => {
     }
 
     res
-      .status(201)
+      .status(200)
       .json({ "Data updated": await Team.findByPk(req.params.id, teamsInfo) });
   } catch (err) {
     next(err);
@@ -84,7 +84,7 @@ export const deleteOneTeam = async (req, res, next) => {
     const team = await Team.destroy({ where: { id: req.params.id } });
     if (!team) return next(notFound("No team found"));
     res
-      .status(200)
+      .status(204)
       .json(`Team with id ${req.params.id} has been successfully deleted`);
   } catch (err) {
     next(err);

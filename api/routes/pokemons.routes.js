@@ -1,6 +1,5 @@
 import { Router } from "express";
 
-import { validateCreationUpdate } from "../middlewares/teams.middlewares.js";
 import {
   getAllPokemons,
   getOnePokemon,
